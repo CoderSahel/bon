@@ -11,6 +11,14 @@ A rewards screen for Android and iOS, built with Flutter. It is a design demo wi
 - The bell says whether the reward is still waiting.
 - Shows three sample bills on swipeable cards.
 
+## Screens
+
+From an Android phone:
+
+| The reward is ready to use | Pick one of five example shops | Once used, the button turns off |
+|---|---|---|
+| <img src="docs/screens/reward.webp" width="240" alt="Rewards screen with a glowing star, a Redeem Now button and a Visa bill"> | <img src="docs/screens/shops.webp" width="240" alt="List of shops to redeem the reward at, including Amazon, Starbucks and Nike"> | <img src="docs/screens/used.webp" width="240" alt="Rewards screen saying the reward was used at Starbucks, with the button turned off"> |
+
 ## Run it
 
 You need [Flutter](https://docs.flutter.dev/get-started/install) and an Android or iOS device, emulator or simulator.
