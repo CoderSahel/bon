@@ -1,4 +1,4 @@
-package com.example.bon
+package `in`.sahelbej.bon
 
 import io.flutter.embedding.android.FlutterActivity
 

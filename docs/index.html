@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bon Rewards</title>
+<meta name="description" content="A rewards screen built with Flutter: use a $10 reward and swipe through sample card bills.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23f0a020'/%3E%3Cpath d='M16 6l3 7 7 .5-5.500 4.700 1.800 7.300L16 21.500 9.700 25.500l1.800-7.300L6 13.500l7-.5z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="wrap top">
+  <strong>Bon Rewards</strong>
+  <nav><a href="#how">How it works</a><a href="#run">Run it</a><a href="https://github.com/CoderSahel/bon">Code</a></nav>
+</header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>One reward, five shops, one choice</h1>
+      <p class="lead">Bon is a single rewards screen built with Flutter. You get a $10 reward, pick a shop to use it at, and swipe through recent card bills.</p>
+      <p>It is a design demo with made-up data. No money, bank or shop is involved.</p>
+      <p>The real thing is a phone app that you run from the code. The panel here is a copy of its steps made for this page, so you can try them: press <strong>Redeem now</strong> and choose a shop, or use the arrows to change the bill.</p>
+    </div>
+    <div class="screen" aria-label="Copy of the rewards screen" role="group">
+      <button type="button" class="plain" id="bell">Notifications</button>
+      <div class="star" aria-hidden="true">★</div>
+      <p class="reward" id="reward"></p>
+      <button type="button" id="redeem"></button>
+      <p id="message" role="status"></p>
+      <h2>Recent credit card bills</h2>
+      <div class="card" id="card" aria-live="polite"></div>
+      <div class="pager">
+        <button type="button" class="plain" id="previous">← Previous</button>
+        <span id="position"></span>
+        <button type="button" class="plain" id="next">Next →</button>
+      </div>
+      <button type="button" class="plain" id="reset">Start over</button>
+    </div>
+  </section>
+
+  <dialog id="shops" aria-labelledby="shops-title">
+    <h2 id="shops-title">Choose your brand</h2>
+    <form method="dialog" id="shop-list"></form>
+  </dialog>
+
+  <section class="wrap" id="how">
+    <h2>How it works</h2>
+    <ol>
+      <li><strong>The reward starts unused.</strong> The star glows and the button is on.</li>
+      <li><strong>Redeem opens a list of shops.</strong> Closing the list without choosing keeps the reward.</li>
+      <li><strong>Choosing a shop uses the reward.</strong> The title and notification change, and the button turns off, so it works only once.</li>
+      <li><strong>Bills are separate.</strong> Swipe to see each card, its amount, its due date and whether it is paid.</li>
+    </ol>
+    <p>The app keeps this only while it is open. Restarting it gives you the reward back.</p>
+  </section>
+
+  <section class="wrap" id="run">
+    <h2>Run it yourself</h2>
+    <p>You need Flutter and an Android or iOS device, emulator or simulator.</p>
+<pre tabindex="0"><code>git clone https://github.com/CoderSahel/bon.git
+cd bon
+flutter pub get
+flutter run</code></pre>
+  </section>
+
+  <section class="wrap">
+    <h2>Current limits</h2>
+    <ul>
+      <li>The reward, bills and card numbers are made up and written in the code.</li>
+      <li>The shop names are examples. Bon has no link to those companies.</li>
+      <li>There is no account, no payment and no saved data.</li>
+    </ul>
+  </section>
+</main>
+<footer class="wrap">Made by Sahel Bej. <a href="https://github.com/CoderSahel/bon">Source code on GitHub</a></footer>
+<script src="app.js?v=1"></script>
+</body>
+</html>
